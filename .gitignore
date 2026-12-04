@@ -1,0 +1,32 @@
+# Publish the current engine and GUI from this experiment workspace.
+/*
+!/.gitignore
+!/gui/
+!/work/
+
+/work/*
+!/work/elo_roundrobin.py
+!/work/rating.py
+!/work/v59-data/
+!/work/v62-engine/
+
+# The self-play executable shares the training data record format.
+/work/v59-data/*
+!/work/v59-data/format.hpp
+
+/work/v62-engine/*
+!/work/v62-engine/CMakeLists.txt
+!/work/v62-engine/src/
+!/work/v62-engine/tests/
+
+# Local builds, caches, and optional trained weights.
+__pycache__/
+*.py[cod]
+build/
+build-*/
+CMakeFiles/
+*.exe
+*.obj
+*.o
+*.bin
+*.log
